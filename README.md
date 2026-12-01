@@ -15,9 +15,19 @@ I build AI applications that connect language models with real software systems.
 | [Role-based multi-agent assistant](https://arunrathore.netlify.app/projects/multi-agent-learning/) | Role-specific LangGraph workflows for students, teachers and parents. | Case study |
 | [SuperGPT: Natural-language data querying](https://arunrathore.netlify.app/projects/supergpt/) | Natural-language analytics across databases and data files. | Case study |
 | [Eyewear attribute classification](https://arunrathore.netlify.app/projects/eyewear-classification/) | Computer vision for eyewear attributes, including frame shape, rim style and material. | Case study |
-| [PDF-Proof](https://arunrathore.netlify.app/projects/pdf-proof/) | Early-stage local PDF privacy and accessibility inspection with JSON and HTML reports. | [Repository](https://github.com/08arunrathore-debug/pdf-proof) |
+| [CRM workflow automation](https://arunrathore.netlify.app/projects/crm-automation/) | n8n and Python integrations for enquiry routing and follow-up workflows. | Case study |
 
 [Explore all project case studies](https://arunrathore.netlify.app/projects/)
+
+## Independent engineering prototypes
+
+I maintain recent product experiments on my [second GitHub account](https://github.com/08arunrathore-debug). The case studies explain the architecture, current implementation evidence and remaining limitations.
+
+| Project | Focus | Source |
+| --- | --- | --- |
+| [PDF Proof](https://arunrathore.netlify.app/projects/pdf-proof/) | Local PDF privacy inspection and scoped accessibility checks; not a complete release certification tool. | [Repository](https://github.com/08arunrathore-debug/pdf-proof) |
+| [StockZero](https://arunrathore.netlify.app/projects/stockzero/) | CPU-based inventory demand forecasting with TabICL, rolling backtests and simulated inventory costs. | [Repository](https://github.com/08arunrathore-debug/stockzero) |
+| [Unified AI Platform](https://arunrathore.netlify.app/projects/unified-ai-system/) | Local Model Context Protocol (MCP) prototype for shared context, artifacts and revision-aware handoffs. | [Repository](https://github.com/08arunrathore-debug/universal-ai-interoperability-platform) |
 
 ## Technical skills
 
@@ -33,6 +43,9 @@ I build AI applications that connect language models with real software systems.
 I share practical notes on AI engineering, retrieval systems and software development on my [technical blog](https://arunrathore.netlify.app/blog/).
 
 - [How to evaluate a RAG pipeline before changing the LLM](https://arunrathore.netlify.app/blog/evaluate-rag-before-changing-models/)
+- [What is an MCP server?](https://arunrathore.netlify.app/blog/what-is-mcp-server/)
+- [How to redact a PDF permanently and verify it](https://arunrathore.netlify.app/blog/how-to-redact-a-pdf-permanently/)
+- [How to run a local LLM without a dedicated GPU](https://arunrathore.netlify.app/blog/run-local-llm-without-gpu/)
 
 ## Get in touch
 
